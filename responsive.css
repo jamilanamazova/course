@@ -1,0 +1,9 @@
+/* style yazacagimiz kodlarin resposivliyini bura yaziriq */
+@media screen and (max-width:992px) {
+    header{
+        padding-inline: 3rem;
+        nav{
+            display: none
+        }
+    }
+}
